@@ -80,6 +80,7 @@ prooffounder/
 │   └── main.py
 ├── data/
 │   └── startups.json
+|   └── founder_contacts.json
 ├── static/
 │   ├── index.html
 │   ├── app.js
