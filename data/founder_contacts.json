@@ -1,0 +1,367 @@
+[
+  {
+    "founder": "Harshil Mathur",
+    "company": "Razorpay",
+    "email": null,
+    "email_type": "Not publicly located",
+    "verified": false
+  },
+  {
+    "founder": "Vidit Aatrey",
+    "company": "Meesho",
+    "email": "investorrelations@meesho.com",
+    "email_type": "Company contact - Investor Relations",
+    "verified": true,
+    "source_url": "https://investors.meesho.com/"
+  },
+  {
+    "founder": "Tarun Mehta",
+    "company": "Ather Energy",
+    "email": "tarun@atherenergy.com",
+    "email_type": "Founder email - publicly listed",
+    "verified": true,
+    "source_url": "https://www.atherenergy.com/"
+  },
+  {
+    "founder": "Jayant Paleti",
+    "company": "Darwinbox",
+    "email": "contact@darwinbox.com",
+    "email_type": "Company contact",
+    "verified": true,
+    "source_url": "https://darwinbox.com/"
+  },
+  {
+    "founder": "Ritesh Arora",
+    "company": "BrowserStack",
+    "email": "support@browserstack.com",
+    "email_type": "Company contact - Support",
+    "verified": true,
+    "source_url": "https://www.browserstack.com/contact"
+  },
+  {
+    "founder": "Abhinav Asthana",
+    "company": "Postman",
+    "email": "info@postman.com",
+    "email_type": "Company contact - General and Media",
+    "verified": true,
+    "source_url": "https://www.postman.com/company/contact-us/"
+  },
+  {
+    "founder": "Abhinav Shashank",
+    "company": "Innovaccer",
+    "email": "support@innovaccer.com",
+    "email_type": "Company contact - Support",
+    "verified": true,
+    "source_url": "https://innovaccer.com/"
+  },
+  {
+    "founder": "Aadit Palicha",
+    "company": "Zepto",
+    "email": "support@zepto.com",
+    "email_type": "Company contact - Support",
+    "verified": true,
+    "source_url": "https://www.zepto.com/"
+  },
+  {
+    "founder": "Varun Dua",
+    "company": "Acko",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Shashank ND",
+    "company": "Practo",
+    "email": "support@practo.com",
+    "email_type": "Company contact - Support",
+    "verified": true,
+    "source_url": "https://www.practo.com/contact"
+  },
+  {
+    "founder": "Lalit Keshre",
+    "company": "Groww",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Bhavin Turakhia",
+    "company": "Zeta",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Sachin Bansal",
+    "company": "Flipkart",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Deepinder Goyal",
+    "company": "Zomato",
+    "email": "info@zomato.com",
+    "email_type": "Company contact - General",
+    "verified": true,
+    "source_url": "https://www.zomato.com/"
+  },
+  {
+    "founder": "Sriharsha Majety",
+    "company": "Swiggy",
+    "email": "support@swiggy.in",
+    "email_type": "Company contact - Support",
+    "verified": true,
+    "source_url": "https://www.swiggy.com/corporate/contact-us/"
+  },
+  {
+    "founder": "Vijay Shekhar Sharma",
+    "company": "Paytm",
+    "email": null,
+    "email_type": "No publicly extractable founder or general contact email located",
+    "verified": false
+  },
+  {
+    "founder": "Nithin Kamath",
+    "company": "Zerodha",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Kunal Shah",
+    "company": "CRED",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Falguni Nayar",
+    "company": "Nykaa",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Yashish Dahiya",
+    "company": "Policybazaar",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Ritesh Agarwal",
+    "company": "OYO",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Bhavish Aggarwal",
+    "company": "Ola",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Peyush Bansal",
+    "company": "Lenskart",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Harsh Jain",
+    "company": "Dream11",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Girish Mathrubootham",
+    "company": "Freshworks",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Sridhar Vembu",
+    "company": "Zoho",
+    "email": "sales@zohocorp.com",
+    "email_type": "Company contact - Sales",
+    "verified": true,
+    "source_url": "https://www.zoho.com/"
+  },
+  {
+    "founder": "Alakh Pandey",
+    "company": "Physics Wallah",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Aman Gupta",
+    "company": "boAt",
+    "email": "info@imaginemarketingindia.com",
+    "email_type": "Company contact - General",
+    "verified": true,
+    "source_url": "https://www.boat-lifestyle.com/"
+  },
+  {
+    "founder": "Varun Alagh",
+    "company": "Mamaearth",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Sahil Barua",
+    "company": "Delhivery",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Abhiraj Singh Bhal",
+    "company": "Urban Company",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Supam Maheshwari",
+    "company": "FirstCry",
+    "email": "customercare@firstcry.com",
+    "email_type": "Company contact - Customer Care",
+    "verified": true,
+    "source_url": "https://www.firstcry.com/contactusEmail"
+  },
+  {
+    "founder": "Deep Kalra",
+    "company": "MakeMyTrip",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Naveen Tewari",
+    "company": "InMobi",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Ankush Sachdeva",
+    "company": "ShareChat",
+    "email": "contact@sharechat.co",
+    "email_type": "Company contact - Product",
+    "verified": true,
+    "source_url": "https://sharechat.com/get-in-touch"
+  },
+  {
+    "founder": "Gaurav Munjal",
+    "company": "Unacademy",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Ronnie Screwvala",
+    "company": "upGrad",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Sujeet Kumar",
+    "company": "Udaan",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Souvik Sengupta",
+    "company": "Infra.Market",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Asish Mohapatra",
+    "company": "OfBusiness",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Amrit Acharya",
+    "company": "Zetwerk",
+    "email": "contact@zetwerk.com",
+    "email_type": "Company contact - General",
+    "verified": true,
+    "source_url": "https://www.zetwerk.com/en-us/about-zetwerk/contact/"
+  },
+  {
+    "founder": "Lokvir Kapoor",
+    "company": "Pine Labs",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Ashneer Grover",
+    "company": "BharatPe",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Krish Subramanian",
+    "company": "Chargebee",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Vikram Chopra",
+    "company": "Cars24",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Niraj Singh",
+    "company": "Spinny",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Abhay Hanjura",
+    "company": "Licious",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Chakradhar Gade",
+    "company": "Country Delight",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Mukesh Bansal",
+    "company": "Cult.fit",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  },
+  {
+    "founder": "Dharmil Sheth",
+    "company": "PharmEasy",
+    "email": null,
+    "email_type": "No publicly extractable email located",
+    "verified": false
+  }
+]

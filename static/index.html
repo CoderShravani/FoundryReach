@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta name="theme-color" content="#101b2d" />
+
+    <meta
+      name="description"
+      content="FoundryReach helps you discover relevant startup founders and prepare thoughtful, personalised outreach."
+    />
+
+    <title>FoundryReach — Founder outreach, with context</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+
+  <body>
+    <div class="app-shell">
+      <!-- SIDEBAR -->
+
+      <aside class="sidebar">
+        <a class="brand" href="#overview">
+          <span class="brand-mark">F</span>
+
+          <span> foundry<span class="brand-light">reach</span> </span>
+        </a>
+
+        <div class="workspace-label">WORKSPACE</div>
+
+        <nav>
+          <button class="nav-item active" data-view="overview">
+            <span class="nav-icon">◫</span>
+            Overview
+          </button>
+
+          <button class="nav-item" data-view="discover">
+            <span class="nav-icon">⌕</span>
+            Discover founders
+          </button>
+
+          <button class="nav-item" data-view="profile">
+            <span class="nav-icon">◎</span>
+            My profile
+          </button>
+
+          <button class="nav-item" data-view="outreach">
+            <span class="nav-icon">↗</span>
+            Outreach tracker
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="privacy-card">
+            <span class="privacy-dot"></span>
+
+            <div>
+              <b>Private by default</b>
+
+              <small> Your drafts stay in your workspace. </small>
+            </div>
+          </div>
+
+          <!-- Neutral identity for a new user -->
+
+          <div class="user-mini"
+     data-view="profile"
+     role="button"
+     tabindex="0"
+     aria-label="Open my profile">
+
+  <div class="avatar" id="sidebar-avatar">U</div>
+
+  <div>
+    <b id="sidebar-name">Your workspace</b>
+    <small id="sidebar-subtitle">Profile not set up</small>
+  </div>
+
+  <span class="more">···</span>
+</div>
+        </div>
+      </aside>
+
+      <!-- MAIN APPLICATION -->
+
+      <main class="main-area">
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+          <div>
+            <span class="breadcrumb">Workspace</span>
+
+            <span class="crumb-sep">/</span>
+
+            <b id="page-name">Overview</b>
+          </div>
+
+          <div class="top-actions">
+            <span class="saved-indicator">
+              <i></i>
+              All changes saved
+            </span>
+
+            <button class="help-btn" title="About FoundryReach" type="button">
+              ?
+            </button>
+          </div>
+        </header>
+
+        <!-- ====================================== -->
+        <!-- OVERVIEW -->
+        <!-- ====================================== -->
+
+        <section id="overview-view" class="view active-view">
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow">YOUR OUTREACH WORKSPACE</div>
+
+              <h1>Make the first hello <em>count.</em></h1>
+
+              <p class="subhead">
+                Find founders worth talking to. Lead with what connects you.
+              </p>
+            </div>
+
+            <button class="primary-btn" data-go="discover" type="button">
+              Find relevant founders
+              <span>↗</span>
+            </button>
+          </div>
+
+          <!-- DASHBOARD STATISTICS -->
+
+          <div class="stats-grid" id="stats-grid">
+            <div class="stat-card">
+              <span>Founders in your pool</span>
+
+              <strong>—</strong>
+
+              <small> Curated India sample </small>
+            </div>
+
+            <div class="stat-card">
+              <span>Drafts ready</span>
+
+              <strong>—</strong>
+
+              <small> Personalised and editable </small>
+            </div>
+
+            <div class="stat-card">
+              <span>Conversations tracked</span>
+
+              <strong>—</strong>
+
+              <small> Updated by you </small>
+            </div>
+
+            <div class="stat-card accent-stat">
+              <span>Profile strength</span>
+
+              <strong>Set up</strong>
+
+              <small> Add context for sharper matches </small>
+            </div>
+          </div>
+
+          <!-- STRONGEST MATCHES -->
+
+          <div class="section-heading">
+            <div>
+              <h2>Your strongest matches</h2>
+
+              <p>
+                Ranked by overlap with your skills, interests and target roles.
+              </p>
+            </div>
+
+            <button class="text-btn" data-go="discover" type="button">
+              View all founders
+              <span>→</span>
+            </button>
+          </div>
+
+          <div id="top-matches" class="match-grid"></div>
+
+          <!-- WORKFLOW AND TRUST -->
+
+          <div class="bottom-grid">
+            <div class="panel workflow-panel">
+              <div class="panel-head">
+                <div>
+                  <h3>A thoughtful outreach workflow</h3>
+
+                  <p>From your background to a real conversation.</p>
+                </div>
+
+                <span class="panel-icon"> ✳ </span>
+              </div>
+
+              <div class="workflow-steps">
+                <div class="workflow-step">
+                  <span>01</span>
+
+                  <div>
+                    <b>Give context</b>
+
+                    <small>
+                      Add your skills, experience and what you want to build.
+                    </small>
+                  </div>
+
+                  <i>✓</i>
+                </div>
+
+                <div class="workflow-step">
+                  <span>02</span>
+
+                  <div>
+                    <b>Find your overlap</b>
+
+                    <small>
+                      See why a founder or company is relevant to you.
+                    </small>
+                  </div>
+
+                  <i>✓</i>
+                </div>
+
+                <div class="workflow-step">
+                  <span>03</span>
+
+                  <div>
+                    <b>Write with intent</b>
+
+                    <small>
+                      Review a short draft grounded in your actual background.
+                    </small>
+                  </div>
+
+                  <i>✓</i>
+                </div>
+
+                <div class="workflow-step">
+                  <span>04</span>
+
+                  <div>
+                    <b>Follow through</b>
+
+                    <small>
+                      Keep every conversation and next step organised.
+                    </small>
+                  </div>
+
+                  <i>✓</i>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel note-panel">
+              <span class="note-kicker"> A NOTE ON TRUST </span>
+
+              <h3>Good outreach is specific, not automated noise.</h3>
+
+              <p>
+                FoundryReach keeps you in control. Every draft is editable,
+                contact details are never invented, and emails are never sent
+                automatically. You review the recipient and message before
+                sending through your own email account.
+              </p>
+
+              <div class="note-signature">
+                Built for considered conversations
+                <span>✦</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================== -->
+        <!-- DISCOVER FOUNDERS -->
+        <!-- ====================================== -->
+
+        <section id="discover-view" class="view">
+          <div class="page-intro">
+            <div class="eyebrow">THE RIGHT PEOPLE, NOT MORE PEOPLE</div>
+
+            <h1>Discover founders</h1>
+
+            <p>
+              Explore individual founders across Indian startups, ranked against
+              the skills and interests extracted from your profile.
+            </p>
+          </div>
+
+          <!-- SEARCH AND FILTERS -->
+
+          <div class="filter-bar">
+            <div class="search-wrap">
+              <span>⌕</span>
+
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Search company, founder, sector or city…"
+                autocomplete="off"
+              />
+            </div>
+
+            <select id="sector-filter">
+              <option value="All">All</option>
+            </select>
+
+            <span class="result-count" id="result-count"> Loading… </span>
+          </div>
+
+          <!-- DISCOVERY CONTENT -->
+
+          <div class="discover-layout">
+            <div id="founder-list" class="founder-list"></div>
+
+            <!-- MATCHING EXPLANATION -->
+
+            <aside class="insight-card">
+              <div class="insight-top">
+                <span class="eyebrow"> MATCHING LOGIC </span>
+
+                <span class="sparkle"> ✳ </span>
+              </div>
+
+              <h3>Relevance over reach.</h3>
+
+              <p>
+                Your ranking is based on explainable overlap, not a black-box
+                score.
+              </p>
+
+              <div class="weight-row">
+                <span>Technical skills</span>
+                <b>30 pts</b>
+              </div>
+
+              <div class="weight-row">
+                <span>Relevant experience</span>
+                <b>25 pts</b>
+              </div>
+
+              <div class="weight-row">
+                <span>Interests and sectors</span>
+                <b>20 pts</b>
+              </div>
+
+              <div class="weight-row">
+                <span>Target roles</span>
+                <b>15 pts</b>
+              </div>
+
+              <div class="weight-row">
+                <span>Professional alignment</span>
+                <b>10 pts</b>
+              </div>
+
+              <div class="insight-foot">
+                Scores are directional signals. Read the reasons and profile
+                before reaching out.
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- ====================================== -->
+        <!-- PROFILE -->
+        <!-- ====================================== -->
+
+        <section id="profile-view" class="view">
+          <div class="page-intro">
+            <div class="eyebrow">START WITH YOUR STORY</div>
+
+            <h1>Your profile</h1>
+
+            <p>
+              The more accurate the context, the more useful the recommendations
+              and drafts.
+            </p>
+          </div>
+
+          <div class="profile-layout">
+            <!-- PROFILE FORM -->
+
+            <form id="profile-form" class="panel profile-form">
+              <div class="form-section-title">
+                <div>
+                  <h3>Professional snapshot</h3>
+
+                  <p>This information powers your matches and email drafts.</p>
+                </div>
+
+                <span class="edit-tag"> EDITABLE </span>
+              </div>
+
+              <label>
+                Full name
+
+                <input
+                  name="name"
+                  type="text"
+                  maxlength="100"
+                  autocomplete="name"
+                  required
+                />
+              </label>
+
+              <label>
+                Professional headline
+
+                <input
+                  name="headline"
+                  type="text"
+                  maxlength="180"
+                  placeholder="e.g. Software Engineer | Backend and AI"
+                />
+              </label>
+
+              <div class="form-two">
+                <label>
+                  Education
+
+                  <input
+                    name="education"
+                    type="text"
+                    maxlength="180"
+                    placeholder="Degree, institution"
+                  />
+                </label>
+
+                <label>
+                  Location
+
+                  <input
+                    name="location"
+                    type="text"
+                    maxlength="100"
+                    placeholder="City, Country"
+                  />
+                </label>
+              </div>
+
+              <label>
+                Experience summary
+
+                <textarea
+                  name="experience"
+                  rows="5"
+                  maxlength="1200"
+                  placeholder="Describe your professional experience and relevant work."
+                ></textarea>
+              </label>
+
+              <label>
+                Previous companies
+
+                <small> Separate each item with a comma </small>
+
+                <input
+                  name="past_companies"
+                  type="text"
+                  placeholder="Company A, Company B"
+                />
+              </label>
+
+              <label>
+                Projects
+
+                <small> Separate each item with a comma </small>
+
+                <input
+                  name="projects"
+                  type="text"
+                  placeholder="Project A, Project B"
+                />
+              </label>
+
+              <label>
+                Achievements
+
+                <small> Separate each item with a comma </small>
+
+                <input
+                  name="achievements"
+                  type="text"
+                  placeholder="Achievement A, Achievement B"
+                />
+              </label>
+
+              <label>
+                Skills
+
+                <small> Separate each item with a comma </small>
+
+                <input
+                  name="skills"
+                  type="text"
+                  placeholder="Python, React, SQL, Machine Learning"
+                />
+              </label>
+
+              <label>
+                Interests
+
+                <small> Separate each item with a comma </small>
+
+                <input
+                  name="interests"
+                  type="text"
+                  placeholder="AI, SaaS, Fintech"
+                />
+              </label>
+
+              <label>
+                Target roles
+
+                <small> Used as ranking signals </small>
+
+                <input
+                  name="target_roles"
+                  type="text"
+                  placeholder="Software Engineer, Backend Engineer"
+                />
+              </label>
+
+              <label>
+                Preferred sectors
+
+                <small>
+                  Eligibility filter; leave blank to consider all sectors
+                </small>
+
+                <input
+                  name="preferred_sectors"
+                  type="text"
+                  placeholder="AI, SaaS, Fintech"
+                />
+              </label>
+
+              <label>
+                Preferred locations
+
+                <small>
+                  Eligibility filter; leave blank for all locations
+                </small>
+
+                <input
+                  name="preferred_locations"
+                  type="text"
+                  placeholder="Bengaluru, Pune, Mumbai"
+                />
+              </label>
+
+              <label>
+                Preferred company stages
+
+                <small> Eligibility filter; leave blank for all stages </small>
+
+                <input
+                  name="preferred_stages"
+                  type="text"
+                  placeholder="Early, Growth"
+                />
+              </label>
+
+              <label>
+                Email address
+
+                <small> Optional; used only as profile context </small>
+
+                <input
+                  name="email"
+                  type="email"
+                  maxlength="200"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                />
+              </label>
+
+              <!-- FORM ACTIONS -->
+
+              <div class="form-actions">
+                <span
+                  id="profile-message"
+                  class="form-message"
+                  aria-live="polite"
+                ></span>
+
+                <button class="primary-btn" type="submit">
+                  Save profile
+                  <span>→</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- PROFILE SIDEBAR -->
+
+            <div class="profile-side">
+              <!-- CV UPLOAD -->
+
+              <div class="panel upload-panel">
+                <div class="upload-icon">↑</div>
+
+                <h3>Bring your CV</h3>
+
+                <p>
+                  Upload a text-based PDF or TXT file. FoundryReach will
+                  identify education, work history, projects, achievements,
+                  skills, interests and role signals, then preview relevant
+                  founders. Review everything before saving.
+                </p>
+
+                <label class="upload-btn">
+                  Choose a file
+
+                  <input
+                    id="resume-file"
+                    type="file"
+                    accept=".pdf,.txt,.md"
+                    hidden
+                  />
+                </label>
+
+                <div
+                  id="resume-result"
+                  class="resume-result"
+                  aria-live="polite"
+                ></div>
+              </div>
+
+              <!-- PROFILE TIP -->
+
+              <div class="panel profile-tip">
+                <span> ✦ PROFILE TIP </span>
+
+                <h3>Show the work, not just the tools.</h3>
+
+                <p>
+                  Specific projects, measurable outcomes and the problems you
+                  enjoy solving make a stronger introduction than a long keyword
+                  list.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================== -->
+        <!-- OUTREACH TRACKER -->
+        <!-- ====================================== -->
+
+        <section id="outreach-view" class="view">
+          <div class="page-intro">
+            <div class="eyebrow">KEEP THE THREAD</div>
+
+            <h1>Outreach tracker</h1>
+
+            <p>
+              A clear view of what you have prepared and what needs a follow-up.
+            </p>
+          </div>
+
+          <div class="tracker-summary" id="tracker-summary"></div>
+
+          <div id="tracker-list" class="tracker-list"></div>
+        </section>
+
+        <!-- ====================================== -->
+        <!-- FOOTER -->
+        <!-- ====================================== -->
+
+        <footer>
+          <span>
+            FOUNDRYREACH
+            <b>·</b>
+            A considered approach to founder outreach
+          </span>
+
+          <span>
+            India startup sample
+            <b>·</b>
+            No automatic emails sent
+          </span>
+        </footer>
+      </main>
+    </div>
+
+    <!-- ====================================== -->
+    <!-- FOUNDER / STARTUP MODAL -->
+    <!-- ====================================== -->
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-backdrop" data-close></div>
+
+      <div class="modal-card">
+        <button
+          class="modal-close"
+          data-close
+          type="button"
+          aria-label="Close dialog"
+        >
+          ×
+        </button>
+
+        <div id="modal-content"></div>
+      </div>
+    </div>
+
+    <!-- ====================================== -->
+    <!-- TOAST NOTIFICATION -->
+    <!-- ====================================== -->
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- APPLICATION JAVASCRIPT -->
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,1288 @@
+[
+  {
+    "id": "razorpay",
+    "company": "Razorpay",
+    "founders": [
+      "Harshil Mathur",
+      "Shashank Kumar"
+    ],
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Payments infrastructure and financial services for businesses.",
+    "signals": [
+      "payments",
+      "fintech",
+      "api",
+      "backend",
+      "developer tools",
+      "saas"
+    ],
+    "website": "https://razorpay.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "meesho",
+    "company": "Meesho",
+    "founders": [
+      "Vidit Aatrey",
+      "Sanjeev Barnwal"
+    ],
+    "sector": "Commerce",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "A social commerce marketplace focused on making online commerce accessible.",
+    "signals": [
+      "marketplace",
+      "commerce",
+      "recommendation systems",
+      "data",
+      "scale",
+      "consumer tech"
+    ],
+    "website": "https://meesho.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "ather-energy",
+    "company": "Ather Energy",
+    "founders": [
+      "Tarun Mehta",
+      "Swapnil Jain"
+    ],
+    "sector": "Mobility / Climate",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Electric two-wheelers and connected mobility products.",
+    "signals": [
+      "iot",
+      "mobility",
+      "hardware software",
+      "computer vision",
+      "data",
+      "sustainability"
+    ],
+    "website": "https://atherenergy.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "darwinbox",
+    "company": "Darwinbox",
+    "founders": [
+      "Jayant Paleti",
+      "Rohit Chennamaneni",
+      "Chaitanya Peddi"
+    ],
+    "sector": "SaaS / HRTech",
+    "city": "Hyderabad",
+    "stage": "Growth",
+    "description": "Cloud-native human capital management software for enterprises.",
+    "signals": [
+      "saas",
+      "enterprise software",
+      "workflow",
+      "backend",
+      "analytics",
+      "automation"
+    ],
+    "website": "https://darwinbox.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "browserstack",
+    "company": "BrowserStack",
+    "founders": [
+      "Ritesh Arora",
+      "Nakul Aggarwal"
+    ],
+    "sector": "Developer Tools",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "description": "Cloud platform for testing websites and mobile applications.",
+    "signals": [
+      "developer tools",
+      "testing",
+      "automation",
+      "cloud",
+      "saas",
+      "engineering"
+    ],
+    "website": "https://browserstack.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "postman",
+    "company": "Postman",
+    "founders": [
+      "Abhinav Asthana",
+      "Ankit Sobti",
+      "Abhijit Kane"
+    ],
+    "sector": "Developer Tools",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "API platform for building, testing and collaborating on APIs.",
+    "signals": [
+      "api",
+      "developer tools",
+      "backend",
+      "javascript",
+      "testing",
+      "platform engineering"
+    ],
+    "website": "https://postman.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "innovaccer",
+    "company": "Innovaccer",
+    "founders": [
+      "Abhinav Shashank",
+      "Kanav Hasija",
+      "Sandeep Gupta"
+    ],
+    "sector": "HealthTech / Data",
+    "city": "Noida",
+    "stage": "Growth",
+    "description": "Healthcare data platform focused on connecting and activating health information.",
+    "signals": [
+      "data engineering",
+      "healthtech",
+      "machine learning",
+      "analytics",
+      "python",
+      "interoperability"
+    ],
+    "website": "https://innovaccer.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "zepto",
+    "company": "Zepto",
+    "founders": [
+      "Aadit Palicha",
+      "Kaivalya Vohra"
+    ],
+    "sector": "Quick Commerce",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "description": "Quick-commerce platform built around high-frequency local fulfilment.",
+    "signals": [
+      "logistics",
+      "optimization",
+      "consumer tech",
+      "data",
+      "backend",
+      "scale"
+    ],
+    "website": "https://zepto.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "acko",
+    "company": "Acko",
+    "founders": [
+      "Varun Dua"
+    ],
+    "sector": "InsurTech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Digital-first insurance products and technology-led insurance operations.",
+    "signals": [
+      "fintech",
+      "insurtech",
+      "automation",
+      "data",
+      "backend",
+      "machine learning"
+    ],
+    "website": "https://acko.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "practo",
+    "company": "Practo",
+    "founders": [
+      "Shashank ND",
+      "Abhinav Lal"
+    ],
+    "sector": "HealthTech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Digital healthcare platform connecting patients and healthcare providers.",
+    "signals": [
+      "healthtech",
+      "platform",
+      "python",
+      "data",
+      "product engineering",
+      "automation"
+    ],
+    "website": "https://practo.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "groww",
+    "company": "Groww",
+    "founders": [
+      "Lalit Keshre",
+      "Harsh Jain",
+      "Ishan Bansal"
+    ],
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Digital investing platform focused on accessible financial products.",
+    "signals": [
+      "fintech",
+      "product engineering",
+      "backend",
+      "security",
+      "data",
+      "mobile"
+    ],
+    "website": "https://groww.in",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "zeta",
+    "company": "Zeta",
+    "founders": [
+      "Bhavin Turakhia",
+      "Ramki Gaddipati"
+    ],
+    "sector": "Fintech / Banking Tech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Modern banking technology and payment infrastructure for financial institutions.",
+    "signals": [
+      "banking technology",
+      "payments",
+      "distributed systems",
+      "backend",
+      "api",
+      "saas"
+    ],
+    "website": "https://zeta.tech",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "flipkart",
+    "company": "Flipkart",
+    "founders": [
+      "Sachin Bansal",
+      "Binny Bansal"
+    ],
+    "sector": "E-commerce",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Large-scale online marketplace and commerce platform.",
+    "signals": [
+      "ecommerce",
+      "marketplace",
+      "distributed systems",
+      "recommendation systems",
+      "data",
+      "backend"
+    ],
+    "website": "https://flipkart.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "zomato",
+    "company": "Zomato",
+    "founders": [
+      "Deepinder Goyal",
+      "Pankaj Chaddah"
+    ],
+    "sector": "FoodTech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Food discovery, ordering and delivery platform.",
+    "signals": [
+      "consumer tech",
+      "logistics",
+      "marketplace",
+      "data",
+      "mobile",
+      "backend"
+    ],
+    "website": "https://zomato.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "swiggy",
+    "company": "Swiggy",
+    "founders": [
+      "Sriharsha Majety",
+      "Nandan Reddy",
+      "Rahul Jaimini"
+    ],
+    "sector": "FoodTech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "On-demand food delivery and convenience commerce platform.",
+    "signals": [
+      "logistics",
+      "optimization",
+      "marketplace",
+      "consumer tech",
+      "data",
+      "backend"
+    ],
+    "website": "https://swiggy.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "paytm",
+    "company": "Paytm",
+    "founders": [
+      "Vijay Shekhar Sharma"
+    ],
+    "sector": "Fintech",
+    "city": "Noida",
+    "stage": "Growth",
+    "description": "Digital payments and financial services platform.",
+    "signals": [
+      "payments",
+      "fintech",
+      "mobile",
+      "security",
+      "backend",
+      "data"
+    ],
+    "website": "https://paytm.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "zerodha",
+    "company": "Zerodha",
+    "founders": [
+      "Nithin Kamath",
+      "Nikhil Kamath"
+    ],
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Technology-led stockbroking and investing platform.",
+    "signals": [
+      "fintech",
+      "platform engineering",
+      "backend",
+      "security",
+      "product engineering",
+      "scale"
+    ],
+    "website": "https://zerodha.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "cred",
+    "company": "CRED",
+    "founders": [
+      "Kunal Shah"
+    ],
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Credit-card payments and member-focused financial products.",
+    "signals": [
+      "fintech",
+      "payments",
+      "consumer tech",
+      "product engineering",
+      "data",
+      "mobile"
+    ],
+    "website": "https://cred.club",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "nykaa",
+    "company": "Nykaa",
+    "founders": [
+      "Falguni Nayar",
+      "Adwaita Nayar"
+    ],
+    "sector": "E-commerce / Beauty",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "description": "Beauty and lifestyle commerce platform with omnichannel operations.",
+    "signals": [
+      "ecommerce",
+      "recommendation systems",
+      "consumer tech",
+      "data",
+      "marketplace",
+      "mobile"
+    ],
+    "website": "https://nykaa.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "policybazaar",
+    "company": "Policybazaar",
+    "founders": [
+      "Yashish Dahiya",
+      "Alok Bansal"
+    ],
+    "sector": "InsurTech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Online insurance and financial product marketplace.",
+    "signals": [
+      "insurtech",
+      "fintech",
+      "marketplace",
+      "data",
+      "automation",
+      "backend"
+    ],
+    "website": "https://policybazaar.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "oyo",
+    "company": "OYO",
+    "founders": [
+      "Ritesh Agarwal"
+    ],
+    "sector": "TravelTech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Technology-enabled hospitality and accommodation network.",
+    "signals": [
+      "travel",
+      "marketplace",
+      "operations",
+      "optimization",
+      "data",
+      "backend"
+    ],
+    "website": "https://oyorooms.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "ola",
+    "company": "Ola",
+    "founders": [
+      "Bhavish Aggarwal",
+      "Ankit Bhati"
+    ],
+    "sector": "Mobility",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Mobility platform connecting riders and drivers.",
+    "signals": [
+      "mobility",
+      "marketplace",
+      "optimization",
+      "maps",
+      "data",
+      "backend"
+    ],
+    "website": "https://olacabs.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "lenskart",
+    "company": "Lenskart",
+    "founders": [
+      "Peyush Bansal",
+      "Amit Chaudhary",
+      "Sumeet Kapahi"
+    ],
+    "sector": "RetailTech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Omnichannel eyewear retail and vision-care technology.",
+    "signals": [
+      "retailtech",
+      "ecommerce",
+      "computer vision",
+      "supply chain",
+      "data",
+      "consumer tech"
+    ],
+    "website": "https://lenskart.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "dream11",
+    "company": "Dream11",
+    "founders": [
+      "Harsh Jain",
+      "Bhavit Sheth"
+    ],
+    "sector": "Gaming / SportsTech",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "description": "Fantasy sports platform and large-scale consumer application.",
+    "signals": [
+      "consumer tech",
+      "gaming",
+      "data",
+      "recommendation systems",
+      "backend",
+      "scale"
+    ],
+    "website": "https://dream11.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "freshworks",
+    "company": "Freshworks",
+    "founders": [
+      "Girish Mathrubootham",
+      "Shan Krishnasamy"
+    ],
+    "sector": "SaaS",
+    "city": "Chennai",
+    "stage": "Growth",
+    "description": "Customer and employee experience software for businesses.",
+    "signals": [
+      "saas",
+      "customer experience",
+      "cloud",
+      "automation",
+      "backend",
+      "analytics"
+    ],
+    "website": "https://freshworks.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "zoho",
+    "company": "Zoho",
+    "founders": [
+      "Sridhar Vembu",
+      "Tony Thomas",
+      "Sreenivas Kanumuru"
+    ],
+    "sector": "SaaS",
+    "city": "Chennai",
+    "stage": "Growth",
+    "description": "Business software suite spanning CRM, finance and collaboration.",
+    "signals": [
+      "saas",
+      "enterprise software",
+      "cloud",
+      "backend",
+      "security",
+      "product engineering"
+    ],
+    "website": "https://zoho.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "physicswallah",
+    "company": "Physics Wallah",
+    "founders": [
+      "Alakh Pandey",
+      "Prateek Maheshwari"
+    ],
+    "sector": "EdTech",
+    "city": "Noida",
+    "stage": "Growth",
+    "description": "Digital learning platform for test preparation and education.",
+    "signals": [
+      "edtech",
+      "learning platforms",
+      "mobile",
+      "data",
+      "video",
+      "backend"
+    ],
+    "website": "https://pw.live",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "boat",
+    "company": "boAt",
+    "founders": [
+      "Aman Gupta",
+      "Sameer Mehta"
+    ],
+    "sector": "Consumer Electronics",
+    "city": "Delhi",
+    "stage": "Growth",
+    "description": "Consumer audio and wearable technology brand.",
+    "signals": [
+      "consumer tech",
+      "ecommerce",
+      "iot",
+      "supply chain",
+      "data",
+      "mobile"
+    ],
+    "website": "https://boat-lifestyle.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "mamaearth",
+    "company": "Mamaearth",
+    "founders": [
+      "Varun Alagh",
+      "Ghazal Alagh"
+    ],
+    "sector": "Consumer / D2C",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Digital-first personal care and consumer products company.",
+    "signals": [
+      "d2c",
+      "ecommerce",
+      "consumer tech",
+      "analytics",
+      "supply chain",
+      "marketing technology"
+    ],
+    "website": "https://mamaearth.in",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "delhivery",
+    "company": "Delhivery",
+    "founders": [
+      "Sahil Barua",
+      "Mohit Tandon",
+      "Bhavesh Manglani"
+    ],
+    "sector": "Logistics",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Technology-led logistics and supply-chain services network.",
+    "signals": [
+      "logistics",
+      "optimization",
+      "data engineering",
+      "automation",
+      "backend",
+      "analytics"
+    ],
+    "website": "https://delhivery.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "urban-company",
+    "company": "Urban Company",
+    "founders": [
+      "Abhiraj Singh Bhal",
+      "Varun Khaitan",
+      "Raghav Chandra"
+    ],
+    "sector": "Services Marketplace",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Managed marketplace for home and beauty services.",
+    "signals": [
+      "marketplace",
+      "consumer tech",
+      "scheduling",
+      "payments",
+      "data",
+      "backend"
+    ],
+    "website": "https://urbancompany.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "firstcry",
+    "company": "FirstCry",
+    "founders": [
+      "Supam Maheshwari",
+      "Amitava Saha"
+    ],
+    "sector": "E-commerce",
+    "city": "Pune",
+    "stage": "Growth",
+    "description": "Parenting and baby-products commerce platform.",
+    "signals": [
+      "ecommerce",
+      "marketplace",
+      "supply chain",
+      "consumer tech",
+      "data",
+      "backend"
+    ],
+    "website": "https://firstcry.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "makemytrip",
+    "company": "MakeMyTrip",
+    "founders": [
+      "Deep Kalra",
+      "Rajesh Magow",
+      "Keyur Joshi"
+    ],
+    "sector": "TravelTech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Online travel booking and trip-planning platform.",
+    "signals": [
+      "travel",
+      "marketplace",
+      "search",
+      "recommendation systems",
+      "data",
+      "backend"
+    ],
+    "website": "https://makemytrip.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "inmobi",
+    "company": "InMobi",
+    "founders": [
+      "Naveen Tewari",
+      "Mohit Saxena",
+      "Amit Gupta"
+    ],
+    "sector": "AdTech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Advertising and marketing technology platform.",
+    "signals": [
+      "adtech",
+      "machine learning",
+      "data engineering",
+      "analytics",
+      "backend",
+      "mobile"
+    ],
+    "website": "https://inmobi.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "sharechat",
+    "company": "ShareChat",
+    "founders": [
+      "Ankush Sachdeva",
+      "Bhanu Pratap Singh",
+      "Farid Ahsan"
+    ],
+    "sector": "Social / Consumer Tech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Social networking and content platform for Indic-language communities.",
+    "signals": [
+      "consumer tech",
+      "recommendation systems",
+      "machine learning",
+      "data",
+      "backend",
+      "scale"
+    ],
+    "website": "https://sharechat.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "unacademy",
+    "company": "Unacademy",
+    "founders": [
+      "Gaurav Munjal",
+      "Roman Saini",
+      "Hemesh Singh"
+    ],
+    "sector": "EdTech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Online learning platform for education and test preparation.",
+    "signals": [
+      "edtech",
+      "learning platforms",
+      "video",
+      "mobile",
+      "data",
+      "backend"
+    ],
+    "website": "https://unacademy.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "upgrad",
+    "company": "upGrad",
+    "founders": [
+      "Ronnie Screwvala",
+      "Mayank Kumar",
+      "Phalgun Kompalli"
+    ],
+    "sector": "EdTech",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "description": "Online higher-education and professional upskilling platform.",
+    "signals": [
+      "edtech",
+      "learning platforms",
+      "saas",
+      "analytics",
+      "data",
+      "product engineering"
+    ],
+    "website": "https://upgrad.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "udaan",
+    "company": "Udaan",
+    "founders": [
+      "Sujeet Kumar",
+      "Amod Malviya",
+      "Vaibhav Gupta"
+    ],
+    "sector": "B2B Commerce",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "B2B commerce and supply-chain platform connecting businesses.",
+    "signals": [
+      "b2b",
+      "marketplace",
+      "logistics",
+      "supply chain",
+      "data",
+      "backend"
+    ],
+    "website": "https://udaan.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "infra-market",
+    "company": "Infra.Market",
+    "founders": [
+      "Souvik Sengupta",
+      "Aaditya Sharda"
+    ],
+    "sector": "ConstructionTech",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "description": "Technology-led procurement and supply platform for construction materials.",
+    "signals": [
+      "b2b",
+      "marketplace",
+      "supply chain",
+      "operations",
+      "data",
+      "saas"
+    ],
+    "website": "https://infra.market",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "ofbusiness",
+    "company": "OfBusiness",
+    "founders": [
+      "Asish Mohapatra",
+      "Ruchi Kalra",
+      "Bhuvan Gupta"
+    ],
+    "sector": "B2B Commerce / Fintech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "B2B commerce and financing platform for SMEs.",
+    "signals": [
+      "b2b",
+      "fintech",
+      "supply chain",
+      "data",
+      "marketplace",
+      "automation"
+    ],
+    "website": "https://ofbusiness.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "zetwerk",
+    "company": "Zetwerk",
+    "founders": [
+      "Amrit Acharya",
+      "Srinath Ramakkrushnan",
+      "Rahul Sharma"
+    ],
+    "sector": "ManufacturingTech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Managed manufacturing network and B2B supply platform.",
+    "signals": [
+      "manufacturing",
+      "b2b",
+      "supply chain",
+      "saas",
+      "data",
+      "operations"
+    ],
+    "website": "https://zetwerk.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "pine-labs",
+    "company": "Pine Labs",
+    "founders": [
+      "Lokvir Kapoor",
+      "Rajul Garg",
+      "Tarun Upadhyay"
+    ],
+    "sector": "Fintech",
+    "city": "Noida",
+    "stage": "Growth",
+    "description": "Merchant commerce and digital payment technology platform.",
+    "signals": [
+      "payments",
+      "fintech",
+      "pos",
+      "backend",
+      "api",
+      "security"
+    ],
+    "website": "https://pinelabs.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "bharatpe",
+    "company": "BharatPe",
+    "founders": [
+      "Ashneer Grover",
+      "Shashvat Nakrani",
+      "Bhavik Koladiya"
+    ],
+    "sector": "Fintech",
+    "city": "New Delhi",
+    "stage": "Growth",
+    "description": "Merchant-focused payments and financial services platform.",
+    "signals": [
+      "payments",
+      "fintech",
+      "merchant technology",
+      "backend",
+      "data",
+      "mobile"
+    ],
+    "website": "https://bharatpe.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "chargebee",
+    "company": "Chargebee",
+    "founders": [
+      "Krish Subramanian",
+      "Rajaraman Santhanam",
+      "Saravanan KP"
+    ],
+    "sector": "SaaS / Billing",
+    "city": "Chennai",
+    "stage": "Growth",
+    "description": "Subscription billing and revenue operations software.",
+    "signals": [
+      "saas",
+      "billing",
+      "payments",
+      "api",
+      "backend",
+      "automation"
+    ],
+    "website": "https://chargebee.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "cars24",
+    "company": "Cars24",
+    "founders": [
+      "Vikram Chopra",
+      "Mehul Agrawal",
+      "Gajendra Jangid"
+    ],
+    "sector": "AutomotiveTech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Used-car commerce and vehicle financing platform.",
+    "signals": [
+      "marketplace",
+      "automotive",
+      "computer vision",
+      "pricing",
+      "data",
+      "backend"
+    ],
+    "website": "https://cars24.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "spinny",
+    "company": "Spinny",
+    "founders": [
+      "Niraj Singh",
+      "Ramanshu Mahaur",
+      "Mohit Gupta"
+    ],
+    "sector": "AutomotiveTech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Used-car buying and selling platform with managed inspection.",
+    "signals": [
+      "marketplace",
+      "automotive",
+      "computer vision",
+      "operations",
+      "data",
+      "backend"
+    ],
+    "website": "https://spinny.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "licious",
+    "company": "Licious",
+    "founders": [
+      "Abhay Hanjura",
+      "Vivek Gupta"
+    ],
+    "sector": "FoodTech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Fresh meat and seafood commerce with controlled supply chain.",
+    "signals": [
+      "ecommerce",
+      "foodtech",
+      "supply chain",
+      "operations",
+      "data",
+      "consumer tech"
+    ],
+    "website": "https://licious.in",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "country-delight",
+    "company": "Country Delight",
+    "founders": [
+      "Chakradhar Gade",
+      "Nitin Kaushal"
+    ],
+    "sector": "FoodTech",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Direct-to-consumer fresh food and essentials supply platform.",
+    "signals": [
+      "d2c",
+      "supply chain",
+      "logistics",
+      "consumer tech",
+      "data",
+      "operations"
+    ],
+    "website": "https://countrydelight.in",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "cultfit",
+    "company": "Cult.fit",
+    "founders": [
+      "Mukesh Bansal",
+      "Ankit Nagori"
+    ],
+    "sector": "Health & Fitness",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Fitness, wellness and healthcare services platform.",
+    "signals": [
+      "healthtech",
+      "consumer tech",
+      "mobile",
+      "recommendation systems",
+      "data",
+      "product engineering"
+    ],
+    "website": "https://cult.fit",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "pharmeasy",
+    "company": "PharmEasy",
+    "founders": [
+      "Dharmil Sheth",
+      "Dhaval Shah",
+      "Siddharth Shah"
+    ],
+    "sector": "HealthTech",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "description": "Digital healthcare and pharmacy commerce platform.",
+    "signals": [
+      "healthtech",
+      "ecommerce",
+      "logistics",
+      "data",
+      "backend",
+      "consumer tech"
+    ],
+    "website": "https://pharmeasy.in",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "rapido",
+    "company": "Rapido",
+    "founders": [
+      "Aravind Sanka",
+      "Pavan Guntupalli",
+      "SR Rishikesh"
+    ],
+    "sector": "Mobility",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Bike taxi and mobility platform for urban transportation.",
+    "signals": [
+      "mobility",
+      "maps",
+      "marketplace",
+      "optimization",
+      "backend",
+      "data"
+    ],
+    "website": "https://rapido.bike",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "blackbuck",
+    "company": "BlackBuck",
+    "founders": [
+      "Rajesh Kumar Naidu Yabaji",
+      "Chanakya Hridaya",
+      "Ramasubramaniam Balasubramaniam"
+    ],
+    "sector": "LogisticsTech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Digital platform for trucking and freight operations.",
+    "signals": [
+      "logistics",
+      "optimization",
+      "fintech",
+      "data",
+      "backend",
+      "supply chain"
+    ],
+    "website": "https://blackbuck.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "glance",
+    "company": "Glance",
+    "founders": [
+      "Naveen Tewari",
+      "Piyush Shah",
+      "Abhay Singhal"
+    ],
+    "sector": "Consumer Tech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "description": "Lock-screen content and consumer internet platform.",
+    "signals": [
+      "consumer tech",
+      "recommendation systems",
+      "machine learning",
+      "mobile",
+      "data",
+      "scale"
+    ],
+    "website": "https://glance.com",
+    "source": "https://startup.talk/india/",
+    "source_note": "Founder-company association cross-referenced against the public India startup directory; verify current role before outreach."
+  },
+  {
+    "id": "coindcx",
+    "company": "CoinDCX",
+    "founders": [
+      "Sumit Gupta",
+      "Neeraj Khandelwal"
+    ],
+    "sector": "Fintech / Crypto Infrastructure",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "description": "Digital asset and financial technology platform.",
+    "signals": [
+      "fintech",
+      "security",
+      "payments",
+      "backend",
+      "api",
+      "data"
+    ],
+    "website": "https://coindcx.com",
+    "source": "https://idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/IDFC-FIRST-Private-Hurun-Indias-Top-200-Self-made-Entrepreneurs-of-the-Millennia-2023.pdf",
+    "source_note": "Founder-company association listed in the IDFC FIRST–Hurun entrepreneur report; current role should be reconfirmed before outreach."
+  },
+  {
+    "id": "renew-power",
+    "company": "ReNew",
+    "founders": [
+      "Sumant Sinha"
+    ],
+    "sector": "ClimateTech / Energy",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "description": "Renewable energy company developing and operating clean energy projects.",
+    "signals": [
+      "climatetech",
+      "energy",
+      "sustainability",
+      "data",
+      "optimization",
+      "software"
+    ],
+    "website": "https://renew.com",
+    "source": "https://idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/IDFC-FIRST-Private-Hurun-Indias-Top-200-Self-made-Entrepreneurs-of-the-Millennia-2023.pdf",
+    "source_note": "Founder-company association listed in the IDFC FIRST–Hurun entrepreneur report; current role should be reconfirmed before outreach."
+  }
+]
